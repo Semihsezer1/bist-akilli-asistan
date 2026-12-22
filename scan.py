@@ -5,7 +5,7 @@ import pandas as pd
 import yfinance as yf
 
 logging.basicConfig(level=logging.INFO)
-TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+TOKEN = os.environ["TELEGRAM_BOT_TOKEN"].strip()
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 LIST_URL = "https://bistsirketleri.com/wp-content/themes/bistsirketleri/assets/downloads/borsa-hisseleri-listesi.csv"
 MIN_TURNOVER = 5_000_000
