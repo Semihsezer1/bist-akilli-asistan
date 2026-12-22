@@ -52,7 +52,9 @@ def telegram_webhook():
     if not chat_id or not text:
         return jsonify({"ok": True}), 200
 
-    if text.startswith("/start"):
+    if text == "/id":
+        reply = f"Telegram Chat ID: {chat_id}"
+    elif text.startswith("/start"):
         reply = (
             "Merhaba! Ben BIST Akilli Asistan.\\n\\n"
             "Komutlar:\\n"
